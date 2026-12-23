@@ -1,2 +1,2 @@
-folium>=0.20.0
+folium<1,>=0.20.0
 markdown>=3.10.2
